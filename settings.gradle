@@ -1,0 +1,10 @@
+rootProject.name = 'sb3_msa3'
+
+include 'gateway-service'
+include 'eureka-server'
+include 'order-service'
+include 'customer-service'
+include 'user-service'
+include 'demo-service'
+include 'product-service'
+include 'bunsik-service'

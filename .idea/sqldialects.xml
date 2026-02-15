@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/bunsik-service/build/resources/main/data.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/bunsik-service/build/resources/main/schema.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/bunsik-service/src/main/resources/data.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/bunsik-service/src/main/resources/schema.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/demo-service/src/main/resources/data.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/demo-service/src/main/resources/schema.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/product-service/build/resources/main/data.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/product-service/build/resources/main/schema.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/product-service/src/main/resources/schema.sql" dialect="GenericSQL" />
+  </component>
+</project>
